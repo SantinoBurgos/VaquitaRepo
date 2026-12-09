@@ -1,0 +1,21 @@
+body {
+  background-color: #f4f6f8;
+}
+
+.table .saldo-positivo {
+  color: #198754;
+  font-weight: 600;
+}
+
+.table .saldo-negativo {
+  color: #dc3545;
+  font-weight: 600;
+}
+
+.qr-box {
+  background: #fff;
+  padding: 12px;
+  display: inline-block;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+}
